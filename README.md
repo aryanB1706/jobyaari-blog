@@ -1,5 +1,17 @@
 # Jobyaari Blog Management System
 
+## Live Project Links & Credentials
+
+Live Website: http://jobyaari-blog.great-site.net
+
+Admin Login URL: http://jobyaari-blog.great-site.net/admin/login
+
+Admin Email: admin@admin.com
+
+Admin Password: password
+
+GitHub Repository: https://github.com/aryanB1706/jobyaari-blog
+
 A Laravel-based Blog Management System with an admin panel, public blog frontend, image uploads, responsive pages, and AJAX filtering for blog listings.
 
 ## Features
